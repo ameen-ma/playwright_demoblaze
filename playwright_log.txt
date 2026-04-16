@@ -1,0 +1,13 @@
+﻿
+Running 8 tests using 4 workers
+
+  Ô£ô  1 [chromium] ÔÇ║ tests\auth.spec.ts:13:7 ÔÇ║ Authentication ÔÇ║ should allow a new user to sign up (2.3s)
+  Ô£ô  4 [chromium] ÔÇ║ tests\homepage.spec.ts:11:7 ÔÇ║ Demoblaze Homepage Verification ÔÇ║ should load homepage and verify key elements (2.2s)
+  Ô£ô  2 [chromium] ÔÇ║ tests\auth.spec.ts:25:7 ÔÇ║ Authentication ÔÇ║ should allow an existing user to log in (5.6s)
+  Ô£ô  5 [firefox] ÔÇ║ tests\auth.spec.ts:13:7 ÔÇ║ Authentication ÔÇ║ should allow a new user to sign up (3.7s)
+  Ô£ô  3 [chromium] ÔÇ║ tests\purchase.spec.ts:17:7 ÔÇ║ Shopping and Purchase Flow ÔÇ║ should add a product to the cart and complete purchase (9.9s)
+  Ô£ô  6 [firefox] ÔÇ║ tests\auth.spec.ts:25:7 ÔÇ║ Authentication ÔÇ║ should allow an existing user to log in (8.4s)
+  Ô£ô  7 [firefox] ÔÇ║ tests\homepage.spec.ts:11:7 ÔÇ║ Demoblaze Homepage Verification ÔÇ║ should load homepage and verify key elements (3.7s)
+  Ô£ô  8 [firefox] ÔÇ║ tests\purchase.spec.ts:17:7 ÔÇ║ Shopping and Purchase Flow ÔÇ║ should add a product to the cart and complete purchase (9.3s)
+
+  8 passed (20.4s)
